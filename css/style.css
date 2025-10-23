@@ -1,0 +1,40 @@
+body{
+    font-family: 'karla', sans-serif;
+}
+/* .bottom-section{
+    text-align: center;
+    margin: 0 100px;
+    padding: 2.5rem 0;
+    border-top: 1px solid #eee;
+} */
+h1,h2,h3 {
+   font-family: 'DM Serif Display', serif;
+}
+.icon-section .icon h3{
+    font-family: 'Karla', sans-serif
+}
+/* .icon-section .icon p{
+    font-family: 'Karla', sans-serif;
+    color: hsl(233, 8%, 62%);
+    line-height: 1.6;
+    margin-top: 0.5rem;
+} */
+
+
+.about-work h2{
+    font-family: 'DM Serif Display', serif;;
+    
+}
+/* .top-section {
+  display: flex;
+  flex-direction: column; /* mobile first: image first */
+/* } */
+
+/* For larger screens (desktop) */
+/* @media (min-width: 768px) {
+  .top-section {
+    flex-direction: row-reverse; /* image goes to the right */
+    /* align-items: center;
+    justify-content: space-between; */
+  /* }
+} */
